@@ -26,7 +26,7 @@
     "claude": "Claude Code compatible"
   },
   "relatedTools": [
-    { "name": "Monday Cursor Plugin", "url": "https://tmhsdigital.github.io/Monday-Cursor-Plugin/", "description": "Monday.com project management integration" },
+    { "name": "Monday Developer Tools", "url": "https://tmhsdigital.github.io/Monday-Developer-Tools/", "description": "Monday.com project management integration" },
     { "name": "Docker Developer Tools", "url": "https://tmhsdigital.github.io/Docker-Developer-Tools/", "description": "Container management and Dockerfile support" },
     { "name": "Developer Tools Directory", "url": "https://tmhsdigital.github.io/Developer-Tools-Directory/", "description": "Browse all TMHSDigital developer tools" }
   ]
